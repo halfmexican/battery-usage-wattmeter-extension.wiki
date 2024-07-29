@@ -1,0 +1,1 @@
+I have limited time and I intend to update the extension with every release of GNOME.
